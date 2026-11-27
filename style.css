@@ -1,0 +1,11 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; background: #f3f4f6; color: #222; }
+.status-panel { max-width: 620px; margin: 60px auto; padding: 28px; background: white; border-radius: 16px; }
+button { padding: 12px 18px; margin-right: 8px; cursor: pointer; }
+.status-panel.completed { background: #e9f7ec; }
+
+.status-panel.completed { border: 3px solid #247447; }
+body.dark-theme { background: #172132; }
+.dark-theme .status-panel { background: #202e44; color: #fff; }
+button:hover { text-decoration: underline; }
+button:focus-visible { outline: 3px solid #ba6200; outline-offset: 3px; }

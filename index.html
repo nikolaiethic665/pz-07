@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM и события</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="status-panel">
+        <h1>Статус практической работы</h1>
+        <p class="status-text">Работа ещё не отмечена как выполненная.</p>
+        <button class="status-button" type="button">Выполнено</button>
+        <button class="reset-button" type="button">Сбросить</button>
+        <p aria-live="polite">Нажатий: <span class="click-count">0</span></p>
+        <button class="theme-button" type="button" aria-pressed="false">Тёмная тема</button>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
